@@ -29,7 +29,7 @@
 }
 
 .mask-custom {
-    background-color: rgba(13, 35, 55, 0.45);
+    background-color: #00000073;
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
@@ -182,17 +182,17 @@ html, body {
 
 .grad-modal {
     background: linear-gradient(
-        to right,
-        #156bc1,
-        #102D50
+        110deg,
+        #164F7D,
+        #0B2948
     );
 }
 
 .offcanvas {
     background: linear-gradient(
-        to right,
-        #156bc1,
-        #102D50
+        110deg,
+        #164F7D,
+        #0B2948
     );
 }
 
@@ -333,7 +333,7 @@ html {
   isolation: isolate;
 }
 
-#about-title::before, #gallery-title::before, #reviews-title::before, #expos-title::before {
+#about-title::before, #reviews-title::before, #expos-title::before, #facts-title::before {
   content: "";
   position: absolute;
   left: 38%;
@@ -345,7 +345,7 @@ html {
   z-index: -1;
 }
 
-#contacts-title::before, #facts-title::before {
+#contacts-title::before, #gallery-title::before {
   content: "";
   position: absolute;
   left: 38%;
@@ -381,8 +381,12 @@ html {
 }
 
 .bg-grad2 {
-   background: #368e91;
-background: linear-gradient(90deg,rgba(54, 142, 145, 1) 0%, rgba(57, 147, 237, 1) 100%);
+   background: linear-gradient(
+        110deg,
+        #247F91 0%,
+        #258DB5 55%,
+        #287BC0 100%
+    );
 }
 
 #carouselExample2 .carousel-item {
@@ -461,7 +465,7 @@ background: linear-gradient(90deg,rgba(54, 142, 145, 1) 0%, rgba(57, 147, 237, 1
   width: 100%;
   opacity: 0;
   transition: .5s ease;
-  background-color: #3993ed;
+  background-color: #258DB5;
 }
 .img-wrapper:hover .overlay {
   opacity: 1;
@@ -505,3 +509,18 @@ background: linear-gradient(90deg,rgba(54, 142, 145, 1) 0%, rgba(57, 147, 237, 1
     }
 }
 
+.footer-bg {
+    background-color: #061729;
+}
+
+.contacts-bg {
+    background-color: #123C60;
+}
+
+.gallery-bg {
+    background-color: #0B2D4B;
+}
+
+.history-bg {
+    background-color: #145A91;
+}
