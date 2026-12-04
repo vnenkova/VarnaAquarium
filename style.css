@@ -58,7 +58,7 @@
 :root {
   --text-color: hsla(210, 50%, 85%, 1);
   --shadow-color: hsla(210, 40%, 52%, .4);
-  --btn-color: hsl(210, 80%, 42%);
+  --btn-color: #145A91;
   --bg-color: #141218;
 }
 
@@ -175,7 +175,7 @@ html, body {
 .dark-section {
     background: linear-gradient(
         to bottom,
-        #156bc1,
+        #145A91,
         #102D50
     );
 }
@@ -244,9 +244,9 @@ body {
   font-style: normal im !important;
 }
 .new-blue-color {
-    color: #156bc1 !important;
+    color: #145A91 !important;
     background-color: #f8f9fa;
-    border-color: #156bc1 !important;
+    border-color: #145A91 !important;
     transition: all 0.3s ease;
 }
 
@@ -257,7 +257,7 @@ body {
 
 .new-blue-color:focus-visible {
     color: #fff !important;
-    background-color: #10599f;
+    background-color: #145A91;
     box-shadow: 0 0 0 0.25rem rgba(21, 107, 193, 0.3);
 }
 
@@ -267,13 +267,14 @@ body {
     border-color: #0d4d8b !important;
 }
 .btn-primary {
-    background-color: #156bc1;
-    border-color: #156bc1;
+    background-color: #114065;
+    border-color: #114065;
     transition: all 0.3s ease;
 }
 
 .btn-primary:hover {
     transform: translateY(-3px);
+    background-color: #3984B5 !important;
 }
 
 .btn-primary:focus {
@@ -289,8 +290,8 @@ body {
 }
 
 .btn-primary:disabled {
-    background-color: #156bc1;
-    border-color: #156bc1;
+    background-color: #114065;
+    border-color: #114065;
     opacity: 0.65;
 }
 .more {
@@ -353,7 +354,7 @@ html {
   width: 150px;
   height: 14px;
   transform: translateX(-50%) skew(-12deg);
-  background: #156bc1;
+  background: #145A91;
   z-index: -1;
 }
 
@@ -373,11 +374,11 @@ html {
 }
 
 .border-blue {
-    border: solid 3px #156bc1 !important;
+    border: solid 3px #145A91 !important;
 }
 
 .blue-badge {
-  background-color: #156bc1 !important;
+  background-color: #114065 !important;
 }
 
 .bg-grad2 {
@@ -523,4 +524,104 @@ html {
 
 .history-bg {
     background-color: #145A91;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #114065;
+    --bs-btn-border-color: #114065;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #114065;
+    --bs-btn-hover-border-color: #114065;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #114065;
+    --bs-btn-active-border-color: #114065;
+    --bs-btn-focus-shadow-rgb: 20, 90, 145;
+}
+
+.btn-info {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: #3984B5;
+    --bs-btn-border-color: #3984B5;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #2878A8;
+    --bs-btn-hover-border-color: #2878A8;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #2878A8;
+    --bs-btn-active-border-color: #2878A8;
+    --bs-btn-focus-shadow-rgb: 57, 132, 181;
+}
+
+.blue-link {
+    color: #145A91 !important;
+}
+
+.accordion-button:not(.collapsed) {
+    color: #145A91;
+    background-color: #E8F1F8;
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    border-color: #145A91;
+    box-shadow: 0 0 0 0.25rem rgba(20, 90, 145, 0.2);
+}
+
+.card-header, .card-footer, .input-group-text {
+    background-color: #e8f1f8 !important;
+}
+
+.text-info {
+    color: #3984B5 !important;
+}
+
+.dropdown-item.active {
+    background-color: #3984B5 !important;
+}
+
+.dropdown-item:focus {
+    background-color: #3984B5 !important;
+}
+
+/* Default pagination */
+.pagination {
+    --bs-pagination-color: #0B2D4B;
+    --bs-pagination-bg: #fff;
+    --bs-pagination-border-color: #d6e5f0;
+
+    /* Hover */
+    --bs-pagination-hover-color: #0B2D4B;
+    --bs-pagination-hover-bg: #E8F1F8;
+    --bs-pagination-hover-border-color: #0B2D4B;
+
+    /* Active page */
+    --bs-pagination-active-color: #fff;
+    --bs-pagination-active-bg: #0B2D4B;
+    --bs-pagination-active-border-color: #0B2D4B;
+
+    /* Focus */
+    --bs-pagination-focus-color: #0B2D4B;
+    --bs-pagination-focus-bg: #E8F1F8;
+    --bs-pagination-focus-box-shadow: 0 0 0 0.25rem rgba(20, 90, 145, 0.25);
+}
+
+/* Inactive tabs */
+.nav-tabs .nav-link {
+    color: #fff;
+}
+
+/* Hover */
+.nav-tabs .nav-link:hover {
+    color: white !important;
+    border-color: transparent;
+}
+
+.nav-link.active:hover {
+    color: #0B2D4B !important;
+}
+
+/* Active tab */
+.nav-tabs .nav-link.active {
+    color: #0B2D4B;
+    background-color: #fff;
+    border-color: #dee2e6 #dee2e6 #fff;
 }
