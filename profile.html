@@ -1,23 +1,22 @@
 <!doctype html>
-<html lang="en">
+<html lang="bg">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>VarnaAquarium – Начало</title>
+    <title>VarnaAquarium – Профил</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <link rel="icon" href="images/fish.png" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="style.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=M+PLUS+Rounded+1c&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   </head>
   <body> 
     <header>
-      <!-- Navbar -->
       <nav class="navbar navbar-expand-lg navbar-light fixed-top mask-custom shadow-lg rounded rounded-5 rounded-top-0 px-2 py-3 px-sm-0 py-sm-0">
         <div class="container py-3 py-lg-2">
-          <a class="navbar-brand" href="index.html"><img src="images/logo-1.webp" alt="Varna Aquarium" width="150px"></a>
+          <a class="navbar-brand" href="index.html"><img src="images/logo-1.webp" alt="Varna Aquarium" width="150"></a>
           <button 
             class="navbar-toggler text-light" 
             type="button"  
@@ -31,7 +30,7 @@
           <div class="collapse navbar-collapse justify-content-between" id="navbarSupportedContent">
             <ul class="navbar-nav me-auto">
               <li class="nav-item">
-                <a class="nav-link text-light fs-5" href="index.html#hero">Начало</a>
+                <a class="nav-link text-light fs-5" href="index.html">Начало</a>
               </li>
               <li class="nav-item dropdown">
                 <a 
@@ -73,24 +72,17 @@
               </li>
             </ul>
             <div class="d-flex gap-3 mt-3 mt-lg-0 justify-content-between">
-              <button style="--content: '➜] Вход';"href="https://twitter.com/kamildyrek" class="animated shadow-lg" data-bs-toggle="modal" data-bs-target="#loginModal">
-                <div class="left"></div>
+              <button style="--content: '➜] Вход';" class="animated shadow-lg" data-bs-toggle="modal" data-bs-target="#loginModal">
                   ➜] Вход
-                <div class="right"></div>
               </button>
-              <button style="--content: '⫶☰ Профил';"href="https://twitter.com/kamildyrek" class="animated shadow">
-                <div class="left"></div>
+              <a style="--content: '⫶☰ Профил';" class="animated shadow text-decoration-none" href="profile.html">
                   ⫶☰ Профил
-                <div class="right"></div>
-              </button>
+              </a>
             </div>  
           </div>
         </div>
       </nav>
-      <!-- Navbar -->
     </header>
-
-      <!--Section: Design Block-->
     <main class="history-bg">
        <div class="container py-5 px-4">
         <div class="text-center my-5">
@@ -104,27 +96,355 @@
             </div>
           <ul class="nav nav-tabs fs-5" id="myTab" role="tablist">
             <li class="nav-item" role="presentation">
-              <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home-tab-pane" type="button" role="tab" aria-controls="home-tab-pane" aria-selected="true"><i class="bi bi-person-lines-fill pe-2"></i>Лични данни</button>
+              <button class="nav-link active" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile-tab-pane" type="button" role="tab" aria-controls="profile-tab-pane" aria-selected="true"><i class="bi bi-person-lines-fill pe-2"></i>Лични данни</button>
             </li>
             <li class="nav-item" role="presentation">
-              <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile-tab-pane" type="button" role="tab" aria-controls="profile-tab-pane" aria-selected="false"><i class="bi bi-ticket-perforated pe-2"></i>Ваучери</button>
+              <button class="nav-link" id="voucher-tab" data-bs-toggle="tab" data-bs-target="#voucher-tab-pane" type="button" role="tab" aria-controls="voucher-tab-pane" aria-selected="false"><i class="bi bi-ticket-perforated pe-2"></i>Ваучери<span class="ms-2 badge text-bg-info rounded-pill">0</span></button>
             </li>
             <li class="nav-item" role="presentation">
-              <button class="nav-link" id="contact-tab" data-bs-toggle="tab" data-bs-target="#contact-tab-pane" type="button" role="tab" aria-controls="contact-tab-pane" aria-selected="false"><i class="bi bi-camera pe-2"></i>Снимки</button>
+              <button class="nav-link" id="photos-tab" data-bs-toggle="tab" data-bs-target="#photos-tab-pane" type="button" role="tab" aria-controls="photos-tab-pane" aria-selected="false"><i class="bi bi-images pe-2"></i>Снимки<span class="ms-2 badge text-bg-info rounded-pill">0</span></button>
             </li>
           </ul>
           <div class="tab-content" id="myTabContent">
-            <div class="tab-pane fade show active" id="home-tab-pane" role="tabpanel" aria-labelledby="home-tab" tabindex="0">...</div>
-            <div class="tab-pane fade" id="profile-tab-pane" role="tabpanel" aria-labelledby="profile-tab" tabindex="0">...</div>
-            <div class="tab-pane fade" id="contact-tab-pane" role="tabpanel" aria-labelledby="contact-tab" tabindex="0">...</div>
-            <div class="tab-pane fade" id="disabled-tab-pane" role="tabpanel" aria-labelledby="disabled-tab" tabindex="0">...</div>
+            <div class="tab-pane fade show active" id="profile-tab-pane" role="tabpanel" aria-labelledby="profile-tab" tabindex="0">
+              <form action="#">
+                <div class="row mt-4">
+                  <div class="col-lg-8">
+                    <div class="card">
+                      <div class="card-header py-3">
+                        <div class="h4 fw-bold text-center"><i class="bi bi-person-lines-fill pe-2"></i>Моята информация</div>
+                      </div>
+                      <div class="card-body">
+                        <div class="row">
+                          <div class="col-lg-6 fs-5 mb-4 mb-lg-0">
+                            <label for="first_name" class="form-label fw-semibold">Име *</label>
+                            <input type="text" placeholder="Въведи своето име..." value="Вероника" class="form-control fs-5" id="first_name">
+                          </div>
+                          <div class="col-lg-6 fs-5">
+                            <label for="last_name" class="form-label fw-semibold">Фамилия *</label>
+                            <input type="text" placeholder="Въведи своята фамилия..." value="Ненкова" class="form-control fs-5" id="last_name">
+                          </div>
+                        </div>
+                        <div class="row mt-4">
+                          <div class="col-lg-6 fs-5 mb-4 mb-lg-0">
+                            <label for="email" class="form-label fw-semibold">Имейл *</label>
+                            <div class="input-group">
+                              <span class="input-group-text fs-5" id="email-addon"><i class="bi bi-envelope blue-link"></i></span>
+                              <input type="email" class="form-control fs-5" placeholder="Въведи своя имейл..." aria-label="Имейл" aria-describedby="email-addon" value="vnenkova@example.com" id="email">
+                            </div>
+                          </div>
+                          <div class="col-lg-6 fs-5">
+                            <label for="phone" class="form-label fw-semibold">Телефон</label>
+                            <div class="input-group">
+                              <span class="input-group-text fs-5" id="phone-addon"><i class="bi bi-telephone blue-link"></i></span>
+                              <input type="tel" class="form-control fs-5" aria-label="Телефон" aria-describedby="phone-addon" value="0879XXXXXX" id="phone">
+                            </div>
+                          </div>
+                        </div>
+                        <div class="row mt-4">
+                          <div class="col-xl-6 fs-5 mb-4 mb-xl-0">
+                            <label for="birthday" class="form-label fw-semibold">Дата на раждане</label>
+                            <div class="input-group">
+                              <span class="input-group-text fs-5" id="bday-addon"><i class="bi bi-calendar blue-link"></i></span>
+                              <input type="date" class="form-control fs-5" aria-label="Дата на раждане" aria-describedby="bday-addon" value="2003-05-30" id="birthday">
+                            </div>
+                          </div>
+                          <div class="col-xl-6 fs-5">
+                            <div class="form-label fw-semibold">Пол</div>
+                            <div class="d-flex gap-5">
+                              <div class="form-check">
+                                <input class="form-check-input" type="radio" name="radioDefault" id="male">
+                                <label class="form-check-label" for="male">
+                                  Мъж
+                                </label>
+                              </div>
+                              <div class="form-check">
+                                <input class="form-check-input" type="radio" name="radioDefault" id="female" checked>
+                                <label class="form-check-label" for="female">
+                                  Жена
+                                </label>
+                              </div>
+                              <div class="form-check">
+                                <input class="form-check-input" type="radio" name="radioDefault" id="other">
+                                <label class="form-check-label" for="other">
+                                  Друго
+                                </label>
+                              </div>
+                            </div>  
+                          </div>
+                        </div>
+                        <div class="row mt-4">
+                          <div class="col-12 fs-5">
+                            <label for="address" class="form-label fw-semibold">Адрес</label>
+                            <div class="input-group">
+                              <span class="input-group-text fs-5" id="address-addon"><i class="bi bi-geo-alt pe-2 blue-link"></i></span>
+                              <input type="text" class="form-control fs-5" placeholder="Въведи своя адрес" value="гр. Варна, ул. &quot;Перник&quot; №26" aria-label="Адрес" aria-describedby="address-addon" id="address" autocomplete="on">
+                            </div>
+                          </div>
+                        </div>
+                        <div class="row mt-4">
+                          <div class="col-lg-6 fs-5 mb-4 mb-lg-0">
+                            <label for="city" class="form-label fw-semibold">Град</label>
+                            <select class="form-select fs-5" aria-label="Град на местоживеена" id="city">
+                              <option>Избери град</option>
+                              <option value="1" selected>Варна</option>
+                              <option value="2">София</option>
+                              <option value="3">Пловдив</option>
+                              <option value="4">Бургас</option>
+                              <option value="5">Видин</option>
+                              <option value="6">Разград</option>
+                              <option value="7">Русе</option>
+                            </select>
+                          </div>
+                          <div class="col-lg-6 fs-5">
+                            <label for="postal_addr" class="form-label fw-semibold">Пощенски код</label>
+                            <input type="text" placeholder="Въведи своя пощенски код..." value="9003" class="form-control fs-5" id="postal_addr">
+                          </div>
+                        </div>
+                        <div class="row mt-4">
+                          <div class="col-12 fs-5">
+                             <label for="additionalInfo" class="form-label fw-semibold">Допълнителна информация</label>
+                             <textarea class="form-control fs-5" id="additionalInfo" rows="5">Обичам котки...</textarea>
+                          </div>
+                        </div>
+                        <div class="row mt-4 border-top pt-4">
+                          <div class="col-lg-6 fs-5 mb-4 mb-lg-0">
+                            <div class="form-check form-switch">
+                              <input class="form-check-input" type="checkbox" role="switch" id="notifCheck" checked>
+                              <label class="form-check-label" for="notifCheck">Искам да получавам известия</label>
+                            </div>
+                            <div class="text-muted fs-6 fw-semibold small mb-0 mt-3">
+                              Известия за новини, събития, ваучери и важни съобщения.
+                            </div>
+                          </div>
+                          <div class="col-lg-6 fs-5">
+                            <div class="form-check form-switch">
+                              <input class="form-check-input" type="checkbox" role="switch" id="ratingCheck">
+                              <label class="form-check-label" for="ratingCheck">Публична оценка</label>
+                            </div>
+                            <div class="text-muted fs-6 fw-semibold small mb-0 mt-3">
+                              Оценката ти за нас ще бъде видима и за останалите потребители.
+                            </div>
+                          </div>
+                        </div>
+                        <div class="row mt-4">
+                          <div class="col-lg-6 fs-5 mb-4 mb-lg-0">
+                            <label for="lang" class="form-label fw-semibold">Предпочитан език</label>
+                            <select class="form-select fs-5" aria-label="Избор на език" id="lang">
+                              <option>Избери език</option>
+                              <option value="1" selected>Български</option>
+                              <option value="2">Английски</option>
+                              <option value="3">Китайски</option>
+                              <option value="4">Испански</option>
+                            </select>
+                          </div>
+                          <div class="col-lg-6 fs-5">
+                            <div class="form-label fw-semibold">Тема на сайта</div>
+                            <input type="radio" class="btn-check" name="options-base" id="option5" checked>
+                            <label class="btn fs-5" for="option5"><i class="bi bi-moon pe-1"></i>Тъмна</label>
+                            <input type="radio" class="btn-check ms-auto" name="options-base" id="option6">
+                            <label class="btn fs-5" for="option6"><i class="bi bi-sun pe-2"></i>Светла</label>
+                          </div>
+                        </div>
+                        <div class="row mt-4 border-top pt-4">
+                          <div class="form-label fw-semibold fs-5">Интереси</div>
+                          <div class="col-lg-6 fs-5">  
+                            <div class="form-check mb-3">
+                              <input class="form-check-input" type="checkbox" value="1" id="animals" checked>
+                              <label class="form-check-label" for="animals">
+                                Морски обитатели
+                              </label>
+                            </div>
+                            <div class="form-check mb-3">
+                              <input class="form-check-input" type="checkbox" value="2" id="expositions" checked>
+                              <label class="form-check-label" for="expositions">
+                                Експозиции
+                              </label>
+                            </div>
+                            <div class="form-check mb-3">
+                              <input class="form-check-input" type="checkbox" value="3" id="programmes">
+                              <label class="form-check-label" for="programmes">
+                                Образователни програми
+                              </label>
+                            </div>
+                          </div>
+                          <div class="col-lg-6 fs-5">
+                            <div class="form-check mb-3">
+                              <input class="form-check-input" type="checkbox" value="4" id="science">
+                              <label class="form-check-label" for="science">
+                                Наука и изследвания
+                              </label>
+                            </div>
+                            <div class="form-check mb-3">
+                              <input class="form-check-input" type="checkbox" value="5" id="env" checked>
+                              <label class="form-check-label" for="env">
+                                Опазване на околната среда
+                              </label>
+                            </div>
+                            <div class="form-check mb-3">
+                              <input class="form-check-input" type="checkbox" value="6" id="oth">
+                              <input type="text" class="form-control fs-5" placeholder="Друго:">
+                            </div>
+                          </div>
+                        </div>
+                        <div class="row border-top pt-4 mt-4 d-none d-lg-block">
+                          <div class="col-12">
+                            <div class="d-flex gap-3 text-end py-4 justify-content-end">
+                              <div>
+                                <button type="submit" class="btn btn-lg btn-primary py-3"><i class="bi bi-check-lg pe-2"></i>Запази промените</button>
+                              </div>
+                              <div>
+                                <button type="reset" class="btn btn-lg btn-outline-dark py-3"><i class="bi bi-arrow-clockwise pe-2"></i>Изчисти</button>
+                              </div>
+                              <div>
+                                <a href="#" class="btn btn-lg btn-outline-danger py-3"><i class="bi bi-x-circle pe-2"></i>Отказ</a>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 mt-4 mt-lg-0">
+                    <div class="card">
+                      <div class="card-header py-3">
+                        <div class="h4 fw-bold text-center"><i class="bi bi-camera pe-2"></i>Профилна снимка</div>
+                      </div>
+                      <div class="card-body">
+                        <div class="text-center">
+                          <img src="images/profile_pic.webp" alt="profile picture" class="rounded rouned-circle img-fluid" width="200" height="200">
+                        </div>
+                        <label for="myfile" class="form-label fw-semibold fs-5">Нова снимка</label>
+                        <input type="file" id="myfile" name="myfile" class="form-control fs-5">
+                        <div class="alert alert-info mt-3 fw-semibold fs-6"><i class="bi bi-info-circle pe-2"></i>Снимката ще бъде видима в профила ти, както и в допълнителни секции на сайта, ако ни изпратиш фотографии или ни оставиш публична оценка.</div>
+                      </div>
+                    </div>
+                    <div class="card mt-4 fs-5">
+                      <div class="card-header py-3">
+                        <div class="h4 fw-bold text-center"><i class="bi bi-bell pe-2"></i>Предпочитания за известия</div>
+                      </div>
+                      <div class="card-body">
+                        <div class="form-check form-switch mb-3">
+                          <input class="form-check-input" type="checkbox" role="switch" id="news" checked>
+                          <label class="form-check-label" for="news">Новини и събития</label>
+                        </div>
+                        <div class="form-check form-switch mb-3">
+                          <input class="form-check-input" type="checkbox" role="switch" id="vouchers" checked>
+                          <label class="form-check-label" for="vouchers">Нови ваучери</label>
+                        </div>
+                        <div class="form-check form-switch mb-3">
+                          <input class="form-check-input" type="checkbox" role="switch" id="prob" checked>
+                          <label class="form-check-label" for="prob">Аварии и прекъсвания</label>
+                        </div>
+                        <div class="form-check form-switch border-bottom pb-4">
+                          <input class="form-check-input" type="checkbox" role="switch" id="prog">
+                          <label class="form-check-label" for="prog">Образователни програми</label>
+                        </div>
+                        <div class="label form-label fw-semibold pt-3 fs-5">Начин на получаване</div>
+                        <div class="form-check mb-3">
+                          <input class="form-check-input" type="checkbox" value="1" id="email_notif" checked>
+                          <label class="form-check-label" for="email_notif">
+                            Имейл
+                          </label>
+                        </div>
+                        <div class="form-check mb-3">
+                          <input class="form-check-input" type="checkbox" value="2" id="push_notif" checked>
+                          <label class="form-check-label" for="push_notif">
+                            Push известие
+                          </label>
+                        </div>
+                        <div class="form-check mb-3">
+                          <input class="form-check-input" type="checkbox" value="3" id="sms_notif">
+                          <label class="form-check-label" for="sms_notif">
+                            SMS
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card mt-4 fs-5">
+                      <div class="card-header py-3">
+                        <div class="h4 fw-bold text-center"><i class="bi bi-lock pe-2"></i>Смяна на парола</div>
+                      </div>
+                      <div class="card-body">
+                        <label for="pwd" class="form-label fw-semibold">Текуща парола</label>
+                        <div class="input-group mb-4">
+                          <input type="password" class="form-control fs-5" placeholder="Текущатата ти парола..." aria-label="Парола" aria-describedby="pwd-addon1" id="pwd" value="12345678">
+                          <span class="input-group-text" id="pwd-addon1"><i class="bi bi-eye"></i></span>
+                        </div>
+                        <label for="new_pwd" class="form-label fw-semibold">Нова парола</label>
+                        <div class="input-group mb-4">
+                          <input type="password" class="form-control fs-5" placeholder="Новата ти парола..." aria-label="Парола" aria-describedby="pwd-addon2" id="new_pwd">
+                          <span class="input-group-text" id="pwd-addon2"><i class="bi bi-eye"></i></span>
+                        </div>
+                        <label for="new_pwd_conf" class="form-label fw-semibold">Повтори паролата</label>
+                        <div class="input-group mb-4">
+                          <input type="password" class="form-control fs-5" placeholder="Новата ти парола..." aria-label="Парола" aria-describedby="pwd-addon3" id="new_pwd_conf">
+                          <span class="input-group-text" id="pwd-addon3"><i class="bi bi-eye"></i></span>
+                        </div>
+                        <div class="row border-top pt-4 mt-4 d-lg-none">
+                          <div class="col-12">
+                            <div class="d-md-flex gap-3 text-end py-4 justify-content-end">
+                              <div class="d-grid d-md-inline-block mb-3 mb-md-0">
+                                <button type="submit" class="btn btn-lg btn-primary py-3"><i class="bi bi-check-lg pe-2"></i>Запази промените</button>
+                              </div>
+                              <div class="d-grid d-md-inline-block mb-3 mb-lg-0">
+                                <button type="reset" class="btn btn-lg btn-outline-dark py-3"><i class="bi bi-arrow-clockwise pe-2"></i>Изчисти</button>
+                              </div>
+                              <div class="d-grid d-md-inline-block">
+                                <a href="#" class="btn btn-lg btn-outline-danger py-3"><i class="bi bi-x-circle pe-2"></i>Отказ</a>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+            <div class="tab-pane fade" id="voucher-tab-pane" role="tabpanel" aria-labelledby="voucher-tab" tabindex="0">
+              <div class="card mt-4">
+                <div class="card-header py-3">
+                  <div class="h4 fw-bold text-center"><i class="bi bi-ticket-perforated pe-2"></i>Моите ваучери</div>
+                </div>
+                <div class="card-body">
+                  <div class="alert alert-info fs-5"><i class="bi bi-info-circle pe-2"></i>В момента нямаш налични ваучери. Изпрати ни твоя лична фотография на наша експозиция и ако я одобрим, ще я публикуваме в сайта ни и ще ти изпратим ваучер!</div>
+                </div>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="photos-tab-pane" role="tabpanel" aria-labelledby="photos-tab" tabindex="0">
+              <div class="card mt-4">
+                <div class="card-header py-3">
+                  <div class="h4 fw-bold text-center"><i class="bi bi-images pe-2"></i>Моите снимки</div>
+                </div>
+                <div class="card-body">
+                  <form action="#" class="mt-4">
+                    <div class="mb-3">
+                      <label for="formFileMultiple" class="form-label fs-5 fw-semibold">Избор на снимки</label>
+                      <input class="form-control fs-5" type="file" id="formFileMultiple" multiple>
+                    </div>
+                    <div class="text-muted fs-6 fw-semibold small mb-0 mt-3">
+                      Moже да прикачиш до 5 снимки. Разрешени формати: .JPEG, .JPG, .PNG, .WEBP.
+                    </div>
+                    <div class="d-md-flex gap-3 text-end py-4 justify-content-end">
+                        <div class="d-grid d-md-inline-block mb-3 mb-md-0">
+                          <button type="submit" class="btn btn-lg btn-primary py-3"><i class="bi bi-send pe-2"></i>Изпрати</button>
+                        </div>
+                        <div class="d-grid d-md-inline-block">
+                          <a href="#" class="btn btn-lg btn-outline-danger py-3"><i class="bi bi-x-circle pe-2"></i>Отказ</a>
+                        </div>
+                      </div>
+                  </form>
+                  <div class="alert alert-info fs-5"><i class="bi bi-info-circle pe-2"></i>Липсват изпратени снимки.</div>
+                </div>
+              </div>
+            </div>
           </div>
        </div>
-      
     </main>
     <footer class="footer-bg text-light mt-auto py-5" data-bs-theme="dark">
       <div class="container text-center">
-        <a href="index.html"><img src="images/logo-1.webp" alt="Varna Aquarium" width="150px"></a>
+        <a href="index.html"><img src="images/logo-1.webp" alt="Varna Aquarium" width="150"></a>
         <div class="mt-3 fs-5"><i class="bi bi-telephone pe-2"></i>087 870 1086</div>
         <div class="d-flex justify-content-center gap-3 mb-4 fs-4 mt-3">
           <a class="link-light" href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
@@ -156,10 +476,9 @@
       </div>
     </footer>
 
-
-    <div class="offcanvas offcanvas-start border-white rounded rounded-5 rounded-start-0" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions" aria-labelledby="offcanvasWithBothOptionsLabel">
+    <div class="offcanvas offcanvas-start border-white rounded rounded-5 rounded-start-0" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions">
       <div class="offcanvas-header">
-        <h5 class="offcanvas-title h3 text-light" id="offcanvasWithBothOptionsLabel"><i class="bi bi-bell-fill pe-2"></i>Моите известия</h5>
+        <div class="offcanvas-title h3 text-light" id="offcanvasWithBothOptionsLabel"><i class="bi bi-bell-fill pe-2"></i>Моите известия</div>
         <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
       </div>
       <div class="offcanvas-body">
@@ -194,25 +513,25 @@
     <div class="modal-dialog">
       <div class="modal-content fs-5">
         <div class="modal-header grad-modal">
-          <h5 class="modal-title text-light fw-bold">Данни за вход</h5>
+          <div class="modal-title text-light fw-bold h5">Данни за вход</div>
           <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
         </div>
         <div class="modal-body">
           <form>
             <div class="container">
             <div class="mb-3">
-              <label class="form-label">Имейл адрес</label>
+              <label class="form-label fw-semibold">Имейл адрес</label>
               <div class="input-group">
-                <input type="email" class="form-control fw-semibold" placeholder="Въведи своя имейл адрес">
+                <input type="email" class="form-control fs-5" placeholder="Въведи своя имейл адрес">
                 <span class="input-group-text blue-link">
                     <i class="bi bi-envelope"></i>
                   </span>
               </div>
             </div>
             <div class="mb-3">
-              <label class="form-label">Парола</label>
+              <label class="form-label fw-semibold">Парола</label>
               <div class="input-group">
-                <input type="password" class="form-control fw-semibold" placeholder="Въведи своята парола">
+                <input type="password" class="form-control fs-5" placeholder="Въведи своята парола">
                 <span class="input-group-text password-toggle blue-link">
                    <i class="bi bi-lock"></i>
                   </span>
@@ -255,34 +574,34 @@
     <div class="modal-dialog">
       <div class="modal-content fs-5">
         <div class="modal-header grad-modal">
-          <h5 class="modal-title text-light fw-bold">Регистрация</h5>
+          <div class="modal-title text-light fw-bold h5">Регистрация</div>
           <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
         </div>
         <div class="modal-body">
           <form>
             <div class="container">
             <div class="mb-3">
-              <label class="form-label">Имейл адрес</label>
+              <label class="form-label fw-semibold">Имейл адрес *</label>
               <div class="input-group">
-                <input type="email" class="form-control fw-semibold" placeholder="Въведи своя имейл адрес">
+                <input type="email" class="form-control fs-5" placeholder="Въведи своя имейл адрес">
                 <span class="input-group-text blue-link">
                     <i class="bi bi-envelope"></i>
                   </span>
               </div>
             </div>
             <div class="mb-3">
-              <label class="form-label">Парола</label>
+              <label class="form-label fw-semibold">Парола *</label>
               <div class="input-group">
-                <input type="password" class="form-control fw-semibold" placeholder="Въведи своята парола">
+                <input type="password" class="form-control fs-5" placeholder="Въведи своята парола">
                 <span class="input-group-text password-toggle blue-link">
                    <i class="bi bi-lock"></i>
                   </span>
               </div>
             </div>
             <div class="mb-3">
-              <label class="form-label">Повтори паролата</label>
+              <label class="form-label fw-semibold">Повтори паролата *</label>
               <div class="input-group">
-                <input type="password" class="form-control fw-semibold" placeholder="Повтори своята парола">
+                <input type="password" class="form-control fs-5" placeholder="Повтори своята парола">
                 <span class="input-group-text password-toggle blue-link">
                    <i class="bi bi-shield-lock"></i>
                   </span>
@@ -300,65 +619,6 @@
     </div>
   </div>
 
-  <div class="toast-container position-fixed bottom-0 end-0 p-3">
-  <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
-    <div class="toast-header">
-      <strong class="me-auto">VarnaAquarium</strong>
-      <small class="fw-semibold">сега</small>
-      <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
-    </div>
-    <div class="toast-body fw-semibold">
-      Успешно се абонирахте за бюлетина!
-    </div>
-  </div>
-</div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-    <script>
-        const fishes = document.querySelectorAll('.fishes, .fish-extra');
-
-        fishes.forEach((fish, index) => {
-            let start = performance.now();
-
-            function swim(time) {
-                const elapsed = (time - start) / 1000;
-                const speed = index === 0 ? 1 : 1.3;
-                const distance = index === 0 ? 8 : 12;
-
-                const x = Math.sin(elapsed * speed) * distance;
-                const y = Math.cos(elapsed * speed * 0.7) * 6;
-                const rotation = Math.sin(elapsed * speed) * 3;
-
-                fish.style.transform =
-                    `translate(${x}px, ${y}px) rotate(${rotation}deg)`;
-
-                requestAnimationFrame(swim);
-            }
-
-            requestAnimationFrame(swim);
-        });
-
-        document.querySelectorAll('.fish-img').forEach(img => {
-          let original = img.src;
-
-          img.addEventListener('mouseenter', (e) => {
-            e.target.src = e.target.dataset.img;
-          });
-
-          img.addEventListener('mouseleave', (e) => {
-            e.target.src = original;
-          });
-        });
-
-        const toastTrigger = document.getElementById('liveToastBtn')
-        const toastLiveExample = document.getElementById('liveToast')
-
-        if (toastTrigger) {
-          const toastBootstrap = bootstrap.Toast.getOrCreateInstance(toastLiveExample)
-          toastTrigger.addEventListener('click', () => {
-            toastBootstrap.show()
-          })
-        }
-
-    </script>
   </body>
 </html>
