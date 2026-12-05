@@ -629,3 +629,11 @@ html {
     background-position: center;
     background-attachment: fixed;
 }
+
+.form-range::-webkit-slider-thumb {
+    background-color: #114065;
+}
+
+.form-range::-moz-range-thumb {
+    background-color: #114065;
+}
