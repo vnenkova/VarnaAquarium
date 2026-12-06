@@ -630,6 +630,14 @@ html {
     background-attachment: fixed;
 }
 
+
+@media (max-width: 768px) {
+    .bg-image {
+        background-image: url("images/bg-31_mob.webp");
+        background-position: center;
+    }
+}
+
 .form-range::-webkit-slider-thumb {
     background-color: #114065;
 }
