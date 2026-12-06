@@ -713,14 +713,14 @@
                           <label for="phone" class="form-label text-light fs-5 fw-semibold">Телефон</label>
                           <div class="input-group input-group-lg">
                             <span class="input-group-text blue-link" id="phone-addon"><i class="bi bi-telephone"></i></span>
-                            <input type="tel" class="form-control" aria-label="Твоят телефон" aria-describedby="phone-addon" id="phone">
+                            <input type="tel" class="form-control" aria-label="Твоят телефон" aria-describedby="phone-addon" id="phone" autocomplete="on">
                           </div>
                         </div>
                         <div class="col-xl-6 mb-4 mb-xl-0">
                           <label for="email" class="form-label text-light fs-5 fw-semibold">Имейл</label>
                           <div class="input-group input-group-lg">
                             <span class="input-group-text blue-link" id="mail-addon"><i class="bi bi-envelope"></i></span>
-                            <input type="email" class="form-control" placeholder="Твоят имейл" aria-label="Твоят имейл" aria-describedby="mail-addon" id="email">
+                            <input type="email" class="form-control" placeholder="Твоят имейл" aria-label="Твоят имейл" aria-describedby="mail-addon" id="email" autocomplete="on">
                           </div>
                         </div>
                       </div>
@@ -816,21 +816,21 @@
           <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
         </div>
         <div class="modal-body">
-          <form>
+          <form action="#">
             <div class="container">
             <div class="mb-3">
-              <label class="form-label fw-semibold">Имейл адрес</label>
+              <label class="form-label fw-semibold" for="login_email">Имейл адрес</label>
               <div class="input-group">
-                <input type="email" class="form-control fs-5" placeholder="Въведи своя имейл адрес">
+                <input type="email" class="form-control fs-5" placeholder="Въведи своя имейл адрес" id="login_email">
                 <span class="input-group-text blue-link">
                     <i class="bi bi-envelope"></i>
                   </span>
               </div>
             </div>
             <div class="mb-3">
-              <label class="form-label fw-semibold">Парола</label>
+              <label class="form-label fw-semibold" for="login_pwd">Парола</label>
               <div class="input-group">
-                <input type="password" class="form-control fs-5" placeholder="Въведи своята парола">
+                <input type="password" class="form-control fs-5" placeholder="Въведи своята парола" id="login_pwd">
                 <span class="input-group-text password-toggle blue-link">
                    <i class="bi bi-lock"></i>
                   </span>
@@ -877,30 +877,30 @@
           <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
         </div>
         <div class="modal-body">
-          <form>
+          <form action="#">
             <div class="container">
             <div class="mb-3">
-              <label class="form-label fw-semibold">Имейл адрес *</label>
+              <label class="form-label fw-semibold" for="reg_email">Имейл адрес *</label>
               <div class="input-group">
-                <input type="email" class="form-control fs-5" placeholder="Въведи своя имейл адрес">
+                <input type="email" class="form-control fs-5" placeholder="Въведи своя имейл адрес" id="reg_email">
                 <span class="input-group-text blue-link">
                     <i class="bi bi-envelope"></i>
                   </span>
               </div>
             </div>
             <div class="mb-3">
-              <label class="form-label fw-semibold">Парола *</label>
+              <label class="form-label fw-semibold" for="reg_pwd">Парола *</label>
               <div class="input-group">
-                <input type="password" class="form-control fs-5" placeholder="Въведи своята парола">
+                <input type="password" class="form-control fs-5" placeholder="Въведи своята парола" id="reg_pwd">
                 <span class="input-group-text password-toggle blue-link">
                    <i class="bi bi-lock"></i>
                   </span>
               </div>
             </div>
             <div class="mb-3">
-              <label class="form-label fw-semibold">Повтори паролата *</label>
+              <label class="form-label fw-semibold" for="reg_pwd_conf">Повтори паролата *</label>
               <div class="input-group">
-                <input type="password" class="form-control fs-5" placeholder="Повтори своята парола">
+                <input type="password" class="form-control fs-5" placeholder="Повтори своята парола" id="reg_pwd_conf">
                 <span class="input-group-text password-toggle blue-link">
                    <i class="bi bi-shield-lock"></i>
                   </span>

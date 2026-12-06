@@ -97,10 +97,10 @@
             </div>
             <div class="row">
               <div class="col-12 d-lg-none">
-                <form class="d-flex mb-4" role="search">
+                <form class="d-flex mb-4" role="search" action="#">
                     <div class="input-group input-group-lg me-2">
                       <span class="input-group-text blue-link" id="search-addon"><i class="bi bi-search"></i></span>
-                      <input type="text" class="form-control" placeholder="Търси по дума, таг..." aria-label="Търсачка" aria-describedby="search-addon">
+                      <input type="text" class="form-control" placeholder="Търси по дума, таг..." aria-label="Търсачка" aria-describedby="search-addon" id="searchField">
                     </div>
                     <button class="btn btn-outline-light fs-5" type="submit">Търси</button>
                   </form>
@@ -270,10 +270,10 @@
                   </div>
                 </div>
                 <div class="col-lg-4 mt-4 mt-lg-0">
-                  <form class="mb-4 d-none d-lg-flex" role="search">
+                  <form class="mb-4 d-none d-lg-flex" role="search" action="#">
                     <div class="input-group input-group-lg me-2">
                       <span class="input-group-text blue-link" id="search-addon1"><i class="bi bi-search"></i></span>
-                      <input type="text" class="form-control" placeholder="Търси по дума, таг..." aria-label="Търсачка" aria-describedby="search-addon1">
+                      <input type="text" class="form-control" placeholder="Търси по дума, таг..." aria-label="Търсачка" aria-describedby="search-addon1" id="searchField1">
                     </div>
                     <button class="btn btn-outline-light fs-5" type="submit">Търси</button>
                   </form>
@@ -322,19 +322,21 @@
                       </div>
                     </div>
                     <div class="card">
+                      <form action="#">
                       <div class="card-header">
-                      <div class="h4 fw-bold text-center py-2">Абонирай се за нашия бюлетин</div>
-                    </div>
+                        <div class="h4 fw-bold text-center py-2">Абонирай се за нашия бюлетин</div>
+                      </div>
                       <div class="card-body">
                         <p class="card-text fs-5">Получавай информация за последните новини и събития директно по имейл.</p>
-                          <input type="email" class="form-control fs-5 mt-4" placeholder="Въведи своя имейл">
+                          <input type="email" class="form-control fs-5 mt-4" placeholder="Въведи своя имейл" id="emailField">
                       </div>
                       <div class="card-footer py-3">
                         <div class="d-grid">
-                            <button class="btn btn-outline-primary btn-lg" id="liveToastBtn"><i class="bi bi-envelope-check-fill pe-2"></i>Абонирай се</button>
-                          </div>
+                          <button type="submit" class="btn btn-outline-primary btn-lg" id="liveToastBtn"><i class="bi bi-envelope-check-fill pe-2"></i>Абонирай се</button>
+                        </div>
                       </div>
-                    </div>
+                    </form>
+                  </div>
                 </div>
                 <div class="col mt-4">
                     <nav aria-label="...">
@@ -516,21 +518,21 @@
           <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
         </div>
         <div class="modal-body">
-          <form>
+          <form action="#">
             <div class="container">
             <div class="mb-3">
-              <label class="form-label fw-semibold">Имейл адрес</label>
+              <label class="form-label fw-semibold" for="login_email">Имейл адрес</label>
               <div class="input-group">
-                <input type="email" class="form-control fs-5" placeholder="Въведи своя имейл адрес">
+                <input type="email" class="form-control fs-5" placeholder="Въведи своя имейл адрес" id="login_email">
                 <span class="input-group-text blue-link">
                     <i class="bi bi-envelope"></i>
                   </span>
               </div>
             </div>
             <div class="mb-3">
-              <label class="form-label fw-semibold">Парола</label>
+              <label class="form-label fw-semibold" for="login_pwd">Парола</label>
               <div class="input-group">
-                <input type="password" class="form-control fs-5" placeholder="Въведи своята парола">
+                <input type="password" class="form-control fs-5" placeholder="Въведи своята парола" id="login_pwd">
                 <span class="input-group-text password-toggle blue-link">
                    <i class="bi bi-lock"></i>
                   </span>
@@ -577,30 +579,30 @@
           <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
         </div>
         <div class="modal-body">
-          <form>
+          <form action="#">
             <div class="container">
             <div class="mb-3">
-              <label class="form-label fw-semibold">Имейл адрес *</label>
+              <label class="form-label fw-semibold" for="reg_email">Имейл адрес *</label>
               <div class="input-group">
-                <input type="email" class="form-control fs-5" placeholder="Въведи своя имейл адрес">
+                <input type="email" class="form-control fs-5" placeholder="Въведи своя имейл адрес" id="reg_email">
                 <span class="input-group-text blue-link">
                     <i class="bi bi-envelope"></i>
                   </span>
               </div>
             </div>
             <div class="mb-3">
-              <label class="form-label fw-semibold">Парола *</label>
+              <label class="form-label fw-semibold" for="reg_pwd">Парола *</label>
               <div class="input-group">
-                <input type="password" class="form-control fs-5" placeholder="Въведи своята парола">
+                <input type="password" class="form-control fs-5" placeholder="Въведи своята парола" id="reg_pwd">
                 <span class="input-group-text password-toggle blue-link">
                    <i class="bi bi-lock"></i>
                   </span>
               </div>
             </div>
             <div class="mb-3">
-              <label class="form-label fw-semibold">Повтори паролата *</label>
+              <label class="form-label fw-semibold" for="reg_pwd_conf">Повтори паролата *</label>
               <div class="input-group">
-                <input type="password" class="form-control fs-5" placeholder="Повтори своята парола">
+                <input type="password" class="form-control fs-5" placeholder="Повтори своята парола" id="reg_pwd_conf">
                 <span class="input-group-text password-toggle blue-link">
                    <i class="bi bi-shield-lock"></i>
                   </span>
