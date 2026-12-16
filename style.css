@@ -294,6 +294,12 @@ body {
    transform: translateY(-3px);
 }
 
+@media (min-width: 992px) {
+    .more {
+        border: 0 !important;
+    }
+}
+
 ::-webkit-scrollbar {
     width: 10px;
 }
